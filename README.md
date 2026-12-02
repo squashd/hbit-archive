@@ -16,13 +16,14 @@ mv .env.example .env
 ```
 
 2. Populate the database environment variables—several!— with your serverless
-SQLite service of choice and generate a new JWT secret (copy the command below).
+   SQLite service of choice and generate a new JWT secret (copy the command below).
 
 ```bash
 openssl rand -base64 32
 ```
 
 3. Fire off the build script
+
 ```bash
 ./scripts/buildscript; docker-compose up --build -d
 ```
@@ -39,7 +40,7 @@ openssl rand -base64 32
 - [x] Set up reverse proxy / API gateway
 - [x] Orchestrate tasks with RPG resolution and registration (kinda)
 - [ ] Implement quest mechanics
-- [ ] Set up a shop (quests, items?) 
+- [ ] Set up a shop (quests, items?)
 - [ ] Make a purdy frontend
 - [ ] ???
 - [ ] Profit
@@ -47,9 +48,11 @@ openssl rand -base64 32
 ## Motivation
 
 hbit is a [Habitica](https://habitica.com/) clone—a task and habit-building
-application with gamified rpg elements. It started as an exploration of 
+application with gamified rpg elements. It started as an exploration of
 resource driven design. Not for any particular architectural fit, just as a
 point of reference of what an end application could or should look like.
 
 The architecture as of now (2024-07-04) consists of an API gateway with an
 auth service and orchestration between registration and task resolutions (do/undo).
+
+hmm
